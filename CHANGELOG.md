@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/nullplatform/scopes-voltmx-foundry-app/compare/v0.2.1...v0.2.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.9 to 2.0.10 ([#21](https://github.com/nullplatform/scopes-voltmx-foundry-app/issues/21)) ([667601b](https://github.com/nullplatform/scopes-voltmx-foundry-app/commit/667601bc3c2125e53c5879ad4602477dfd972a29))
+
 ## [0.2.1](https://github.com/nullplatform/scopes-voltmx-foundry-app/compare/v0.2.0...v0.2.1) (2026-12-16)
 
 
